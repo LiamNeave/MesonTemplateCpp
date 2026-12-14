@@ -1,3 +1,5 @@
+# This entire .build should be configured for your project
+# Whats in this build file is mostly for your own reference
 project(
     'Template', 
     'cpp', 
