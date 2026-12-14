@@ -3,7 +3,11 @@
 project(
     'Template', 
     'cpp', 
-    default_options: ['cpp_std=c++17']
+    default_options: [
+        'cpp_std=c++17', #change vertion here
+        warning_level=3,
+        werror=true #treat warnings as errors
+        ]
 )
 
 inc = include_directories('include')
